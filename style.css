@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    background-color: aliceblue;
+}
+header{
+    background-color: aliceblue;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    font-size: larger;
+}
+h1{
+    font-size: larger;
+}
+p{
+    font-size: larger;
+    padding: 10px;
+    color: darkcyan;
+}
+nav {
+    background-color: rosybrown;
+}
+nav ul li a{
+     color: white;
+     font-size: 18px;
+}
+# hero{
+    background-color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    color:aliceblue;
+}
+#hero h2{
+    color: black;
+    padding: auto;
+    margin-bottom: 15px;
+    margin-top: 10px
+}
+#hero p{
+    color:darkcyan;
+    margin bottom: 15px;
+}
+#Home{
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+#Home h2{
+    text-align: center;
+    padding: 15px;
+}
+#Home p{
+color:rosybrown;
+}
+#Home About{
+    margin-top: 10px;
+    text-align: end;
+    margin: 15px;
+}
+#About h2{
+ text-align: center;
+}
+#About p{
+    color: rosybrown;
+    padding: 10px;
+    text-align: center;
+}
+form{
+    padding: 20px;
+    margin-top: 20px;
+}
+fieldset{
+    text-align: center;
+    width: fit-content;
+    height: fit-content;
+    margin: auto;
+    padding: 20px;
+    border-radius: 0cqmax;
+    border-radius: 10px;
+    color:2px solid #077cc;
+}
+label{
+    text-align: left;
+    display: block;
+    margin: 10px;
+    font-weight: bold;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+#Contact{
+    text-align: center;
+    padding: 10px;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+button{
+    width: 100%;
+    padding: auto;
+    text-align: center;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: larger;
+    cursor: auto;
+}
+footer{
+    background-color: aliceblue;
+}
+footer p{
+    color: rosybrown;
+    padding: 10px;
+}
+@media (max-width:455px)
+{
+    nav ul{
+        flex-direction: column;
+         align-items: ;: center;
+    }
+    nav li{
+        margin: 10px;
+    }
+    header h2{
+        padding: 10px;
+    }
+#hero h2{
+    padding: 15px;
+}
+p{
+    padding-left: auto;
+}
+fieldset{
+    text-align: center;
+    padding: 10px;
+}
+section{
+    padding: 10px,15px;
+}
+button{
+    align-content: center;
+}
+}
+    
